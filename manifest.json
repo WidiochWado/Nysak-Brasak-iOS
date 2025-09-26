@@ -1,0 +1,8 @@
+{
+  "bundleIdentifier": "com.yourname.testapp",
+  "appName": "Test App",
+  "version": "0.1",
+  "developerName": "Your Name",
+  "downloadURL": "https://example.com/yourapp.ipa",
+  "minOSVersion": "13.0"
+}

@@ -1,0 +1,11 @@
+{
+  apps [
+    {
+      bundleIdentifier com.yourname.testapp,
+      appName Test App,
+      version 0.1,
+      developerName Your Name,
+      manifestURL httpsexample.commanifest.json
+    }
+  ]
+}
